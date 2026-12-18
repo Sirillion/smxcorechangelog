@@ -2,6 +2,26 @@
   <img src="https://i.imgur.com/IdwmiO7.png" width="1080" title="SMX">
 </p>
 
+## **v3.5.16.558**
+
+`Branch: Stable Release - Released: 18.12.2026`
+
+For the 3.x versions of the game. Download: [SMX 3.0](https://github.com/Sirillion/SMX-3.0/releases)
+
+### CHANGES:
+- Updated for 7 Days to Die V3.5 (b16).
+- SMX now handles the game's UI margin and UI size options much better, also on ultrawide screens.
+
+### FIXES:
+- Images with the SMX figure are no longer stretched on ultrawide screens.
+
+### UPDATES:
+- Changelog news entries in the main menu updated to the current version.
+
+
+---
+
+
 ## **v2.6.14.1**
 
 `Branch: Current Development - Released: UPCOMING`
